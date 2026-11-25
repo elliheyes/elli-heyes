@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Elli Heyes
 
 🎓 I'm currently a **Postdoc** at **California Institute of Technology** sponsored by a **Lindemann Fellowship**.  
-My work applies **machine learning** and **numerical methods** to study objects in **mathematics** and **theoretical physics**.
+My work applies **machine learning** methods to study objects in **geometry, topology** and **theoretical physics**.
 
 ---
 
